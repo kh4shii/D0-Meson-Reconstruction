@@ -186,7 +186,7 @@ void d0_reconstruction_correlation()
     hD0PtVsDeltaPhi->Draw("COLZ"); // COLZ for color map
     c4->SaveAs("d0_pt_vs_delta_phi.png");
 
-    // 5. Clean up (optional, ROOT handles memory for histograms created with 'new' in macros)
+    // Clean up
     // delete hInvMass;
     // delete hD0Pt;
     // delete hTriggerPt;
